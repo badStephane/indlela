@@ -11,14 +11,14 @@ export const metadata: Metadata = {
   description: "Les cadres valident la progression des jeunes ; les familles la suivent.",
   applicationName: "Indlela",
   appleWebApp: { capable: true, title: "Indlela", statusBarStyle: "default" },
-  icons: { icon: "/icon.svg", apple: "/icon.svg" },
+  icons: { icon: "/icon.svg", apple: "/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#F4F1E8",
+  themeColor: "#ffffff",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

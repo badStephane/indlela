@@ -31,7 +31,7 @@ const ROUTES = [
   "/jeune/corriger",
   OFFLINE,
 ];
-const ASSETS = ["/logo.svg", "/icon.svg", "/manifest.webmanifest"];
+const ASSETS = ["/logo.svg", "/icon.svg", "/apple-touch-icon.png", "/icon-192.png", "/icon-512.png", "/manifest.webmanifest"];
 const STATIC_IN_HTML = /\/_next\/static\/[^"'\s)\\]+/g;
 
 async function precache() {
